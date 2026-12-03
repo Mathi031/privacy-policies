@@ -7,6 +7,7 @@ This repository hosts the privacy policies for the mobile applications published
 | App | English | Español |
 |-----|---------|---------|
 | QR Scanner | [Privacy Policy](https://mathi031.github.io/privacy-policies/qrscanner/) | [Política de Privacidad](https://mathi031.github.io/privacy-policies/qrscanner/es) |
+| Manzanero Maps | [Privacy Policy](https://mathi031.github.io/privacy-policies/manzanero-maps/) | [Política de Privacidad](https://mathi031.github.io/privacy-policies/manzanero-maps/es) |
 
 ## Repository Structure
 
@@ -15,9 +16,12 @@ privacy-policies/
 ├── README.md          This file
 ├── _config.yml        Jekyll configuration (jekyll-theme-cayman)
 ├── index.md           Landing page listing covered apps
-└── qrscanner/
-    ├── index.md       QR Scanner — Privacy Policy (English, default)
-    └── es.md          QR Scanner — Política de Privacidad (Spanish)
+├── qrscanner/
+│   ├── index.md       QR Scanner — Privacy Policy (English, default)
+│   └── es.md          QR Scanner — Política de Privacidad (Spanish)
+└── manzanero-maps/
+    ├── index.md       Manzanero Maps — Privacy Policy (English, default)
+    └── es.md          Manzanero Maps — Política de Privacidad (Spanish)
 ```
 
 Each app gets its own folder. The English policy lives in `index.md` (served at the folder root) and the Spanish translation in `es.md`.
