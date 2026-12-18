@@ -1,0 +1,27 @@
+# Rutas de Arequipa — Política de Privacidad
+
+Última actualización: 14 de diciembre de 2026
+
+[English version](./)
+
+## Introducción
+
+Rutas de Arequipa (`pe.rutasarequipa.app`) es una aplicación desarrollada por George Miguel Puma Salcedo. Para consultas o solicitudes sobre tus datos, escribe a [mathi0369@gmail.com](mailto:mathi0369@gmail.com) o usa el [sitio del desarrollador](https://georgepuma.dev).
+
+## Ubicación
+
+Si das permiso, la aplicación muestra tu ubicación en el mapa y la usa para orientar el viaje. Al iniciar la guía, Android permite que la ubicación siga actualizándose aunque cambies de aplicación o bloquees el teléfono. El seguimiento del viaje termina al pulsar «Finalizar». Puedes usar un origen manual y confirmar las etapas de la guía desde la aplicación. El historial completo del GPS del viaje se procesa en el dispositivo y no se envía a nuestro servidor.
+
+## Mapa, búsqueda y caminatas
+
+OpenFreeMap recibe solicitudes de teselas para cargar la zona visible. Photon recibe el texto que escribes y un área de referencia en Arequipa. La búsqueda también puede usar el geocodificador de Android como respaldo. OSRM/FOSSGIS recibe por HTTPS el inicio y fin de cada tramo a pie, que pueden incluir un punto derivado de tu ubicación. Estas consultas se usan para mostrar el mapa, sugerir resultados o calcular indicaciones.
+
+El dispositivo conserva tu tema, tus lugares guardados y hasta quince lugares recientes. Puedes quitar los lugares guardados desde la app. Para borrar todo el almacenamiento local, usa los ajustes de Android o desinstala la aplicación.
+
+## Reportes voluntarios
+
+Si el envío de reportes está disponible, puedes aportar un comentario sobre una línea, su letrero o una zona de subida o bajada. El servicio Supabase recibe por HTTPS el comentario, la línea y el sentido, el punto del recorrido cuando corresponda y un identificador de sesión anónima. Los reportes incluyen fecha y estado de revisión. Esta versión no pide ni envía fotos. Evita escribir nombres, datos de contacto u otra información personal en tu comentario.
+
+Usamos los reportes para corregir y corroborar información del transporte. Solo se muestran públicamente las observaciones aprobadas. Puedes retirar un reporte desde «Acerca de Rutas de Arequipa» → «Mis aportes». El retiro elimina la observación publicada y deja el reporte pendiente de purga. Los reportes pendientes caducan a los 30 días. Las observaciones aprobadas se conservan mientras respalden el catálogo o hasta que se retiren.
+
+La app funciona sin publicidad ni analítica de uso. Para solicitar el acceso, la corrección o la eliminación de los datos de un aporte, escribe a [mathi0369@gmail.com](mailto:mathi0369@gmail.com). Si conservas el código de aporte, inclúyelo para que podamos localizarlo. Conserva en privado tus credenciales y los códigos de sesión.

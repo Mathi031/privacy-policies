@@ -8,6 +8,7 @@ This repository hosts the privacy policies for the mobile applications published
 |-----|---------|---------|
 | QR Scanner | [Privacy Policy](https://mathi031.github.io/privacy-policies/qrscanner/) | [Política de Privacidad](https://mathi031.github.io/privacy-policies/qrscanner/es) |
 | Manzanero Maps | [Privacy Policy](https://mathi031.github.io/privacy-policies/manzanero-maps/) | [Política de Privacidad](https://mathi031.github.io/privacy-policies/manzanero-maps/es) |
+| Rutas de Arequipa | [Privacy Policy](https://mathi031.github.io/privacy-policies/rutas-arequipa/) | [Política de Privacidad](https://mathi031.github.io/privacy-policies/rutas-arequipa/es) |
 
 ## Repository Structure
 
@@ -19,9 +20,12 @@ privacy-policies/
 ├── qrscanner/
 │   ├── index.md       QR Scanner — Privacy Policy (English, default)
 │   └── es.md          QR Scanner — Política de Privacidad (Spanish)
-└── manzanero-maps/
-    ├── index.md       Manzanero Maps — Privacy Policy (English, default)
-    └── es.md          Manzanero Maps — Política de Privacidad (Spanish)
+├── manzanero-maps/
+│   ├── index.md       Manzanero Maps — Privacy Policy (English, default)
+│   └── es.md          Manzanero Maps — Política de Privacidad (Spanish)
+└── rutas-arequipa/
+    ├── index.md       Rutas de Arequipa — Privacy Policy (English, default)
+    └── es.md          Rutas de Arequipa — Política de Privacidad (Spanish)
 ```
 
 Each app gets its own folder. The English policy lives in `index.md` (served at the folder root) and the Spanish translation in `es.md`.
