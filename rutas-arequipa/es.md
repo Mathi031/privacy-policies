@@ -1,6 +1,6 @@
 # Rutas de Arequipa — Política de Privacidad
 
-Última actualización: 14 de diciembre de 2026
+Última actualización: 18 de diciembre de 2026
 
 [English version](./)
 
@@ -20,8 +20,20 @@ El dispositivo conserva tu tema, tus lugares guardados y hasta quince lugares re
 
 ## Reportes voluntarios
 
-Si el envío de reportes está disponible, puedes aportar un comentario sobre una línea, su letrero o una zona de subida o bajada. El servicio Supabase recibe por HTTPS el comentario, la línea y el sentido, el punto del recorrido cuando corresponda y un identificador de sesión anónima. Los reportes incluyen fecha y estado de revisión. Esta versión no pide ni envía fotos. Evita escribir nombres, datos de contacto u otra información personal en tu comentario.
+Si el envío de reportes está disponible, puedes aportar un comentario sobre una línea, su letrero o una zona de subida o bajada. El servicio Supabase recibe por HTTPS el comentario, la línea y el sentido, el punto del recorrido cuando corresponda y un identificador de sesión anónima. Cuando la verificación de la app está activa, el envío y el retiro pasan por nuestro servidor, que comprueba un token corto de la instalación. Los reportes incluyen fecha y estado de revisión. Esta versión no pide ni envía fotos. Evita escribir nombres, datos de contacto u otra información personal en tu comentario.
 
 Usamos los reportes para corregir y corroborar información del transporte. Solo se muestran públicamente las observaciones aprobadas. Puedes retirar un reporte desde «Acerca de Rutas de Arequipa» → «Mis aportes». El retiro elimina la observación publicada y deja el reporte pendiente de purga. Los reportes pendientes caducan a los 30 días. Las observaciones aprobadas se conservan mientras respalden el catálogo o hasta que se retiren.
 
-La app funciona sin publicidad ni analítica de uso. Para solicitar el acceso, la corrección o la eliminación de los datos de un aporte, escribe a [mathi0369@gmail.com](mailto:mathi0369@gmail.com). Si conservas el código de aporte, inclúyelo para que podamos localizarlo. Conserva en privado tus credenciales y los códigos de sesión.
+## Publicidad y compras
+
+La aplicación puede mostrar un anuncio de apertura (App Open) al iniciar el proceso, no durante la guía de viaje. Los anuncios los sirve Google AdMob. AdMob puede tratar el identificador de publicidad del dispositivo, datos técnicos del aparato e interacciones con el anuncio, según las [políticas de Google](https://policies.google.com/privacy). Puedes desactivar los anuncios con una compra única in-app («Quitar anuncios») gestionada por Google Play Billing; el estado de la compra se restaura con tu cuenta de Google Play.
+
+Cuando la compra se verifica en nuestro servidor, la app envía el token de compra de Google Play. El servidor consulta a Google el estado de ese pedido, guarda el token para reconocer la compra y los reembolsos, y devuelve un comprobante firmado que el teléfono guarda. Ese comprobante no incluye tu nombre ni tu correo.
+
+## Integridad de la app y catálogo
+
+La guía y el catálogo de recorridos funcionan sin conexión. El catálogo viaja cifrado dentro de la app y se descifra en el teléfono. Si hay red, la app puede preguntar a nuestro servidor si hay un catálogo más nuevo y, si lo hay, descargarlo por una URL temporal. Esa consulta no envía tu ubicación ni el destino.
+
+Para proteger compras, aportes y actualizaciones de catálogo, la versión de tienda puede pedir a Google Play un token de integridad del dispositivo y de la instalación. El token se envía a nuestro servidor, que lo verifica con Google y emite un permiso de corta duración. Si esa comprobación falla o no hay red, el mapa y la guía siguen disponibles. No usamos esa comprobación para bloquear la consulta de buses.
+
+No usamos un SDK propio de analítica de uso. Para solicitar el acceso, la corrección o la eliminación de los datos de un aporte, escribe a [mathi0369@gmail.com](mailto:mathi0369@gmail.com). Si conservas el código de aporte, inclúyelo para que podamos localizarlo. Conserva en privado tus credenciales y los códigos de sesión.

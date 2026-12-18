@@ -1,6 +1,6 @@
 # Rutas de Arequipa — Privacy Policy
 
-Last updated: December 14, 2026
+Last updated: December 18, 2026
 
 [Versión en español](./es)
 
@@ -20,8 +20,20 @@ The device stores your theme, saved places, and up to fifteen recent places. You
 
 ## Voluntary reports
 
-If report submission is available, you may add a comment about a line, its sign, or a boarding/alighting area. Supabase receives over HTTPS the comment, the line and direction, the point on the route when relevant, and an anonymous session identifier. Reports include a date and review status. This version does not request or send photos. Avoid writing names, contact details, or other personal information in your comment.
+If report submission is available, you may add a comment about a line, its sign, or a boarding/alighting area. Supabase receives over HTTPS the comment, the line and direction, the point on the route when relevant, and an anonymous session identifier. When app verification is active, submission and withdrawal go through our server, which checks a short-lived installation token. Reports include a date and review status. This version does not request or send photos. Avoid writing names, contact details, or other personal information in your comment.
 
 We use reports to correct and corroborate transit information. Only approved observations are shown publicly. You can withdraw a report from «Acerca de Rutas de Arequipa» → «Mis aportes». Withdrawal removes the published observation and leaves the report pending purge. Pending reports expire after 30 days. Approved observations are kept while they support the catalog or until withdrawn.
 
-The app has no advertising and no usage analytics. To request access, correction, or deletion of contribution data, email [mathi0369@gmail.com](mailto:mathi0369@gmail.com). If you keep a contribution code, include it so we can locate the record. Keep your credentials and session codes private.
+## Advertising and purchases
+
+The app may show an opening ad (App Open) when the process starts, not during trip guidance. Ads are served by Google AdMob. AdMob may process the device advertising ID, technical device data, and interactions with the ad, according to [Google's policies](https://policies.google.com/privacy). You can turn ads off with a one-time in-app purchase («Quitar anuncios») managed by Google Play Billing. Purchase status is restored with your Google Play account.
+
+When the purchase is verified on our server, the app sends the Google Play purchase token. The server asks Google for the status of that order, stores the token to recognize the purchase and refunds, and returns a signed receipt that the phone stores. That receipt does not include your name or email.
+
+## App integrity and catalog
+
+Trip guidance and the route catalog work offline. The catalog travels encrypted inside the app and is decrypted on the phone. If there is a network connection, the app may ask our server whether a newer catalog is available and, if so, download it through a temporary URL. That request does not send your location or destination.
+
+To protect purchases, contributions, and catalog updates, the store version may ask Google Play for an integrity token of the device and the installation. The token is sent to our server, which verifies it with Google and issues a short-lived permit. If that check fails or there is no network, the map and guidance remain available. We do not use that check to block looking up buses.
+
+We do not use our own usage-analytics SDK. To request access, correction, or deletion of contribution data, email [mathi0369@gmail.com](mailto:mathi0369@gmail.com). If you keep a contribution code, include it so we can locate the record. Keep your credentials and session codes private.
