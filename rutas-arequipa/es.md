@@ -1,6 +1,6 @@
 # Rutas de Arequipa — Política de Privacidad
 
-Última actualización: 18 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 [English version](./)
 
@@ -14,7 +14,7 @@ Si das permiso, la aplicación muestra tu ubicación en el mapa y la usa para or
 
 ## Mapa, búsqueda y caminatas
 
-OpenFreeMap recibe solicitudes de teselas para cargar la zona visible. Photon recibe el texto que escribes y un área de referencia en Arequipa. La búsqueda también puede usar el geocodificador de Android como respaldo. OSRM/FOSSGIS recibe por HTTPS el inicio y fin de cada tramo a pie, que pueden incluir un punto derivado de tu ubicación. Estas consultas se usan para mostrar el mapa, sugerir resultados o calcular indicaciones.
+En las versiones posteriores a la 0.5.4, el mapa de calles va incluido en la aplicación, y verlo no envía datos a ningún proveedor de mapas. En la versión 0.5.4 y las anteriores, OpenFreeMap recibe solicitudes de teselas para cargar la zona visible. Photon recibe el texto que escribes y un área de referencia en Arequipa. La búsqueda también puede usar el geocodificador de Android como respaldo. OSRM/FOSSGIS recibe por HTTPS el inicio y fin de cada tramo a pie, que pueden incluir un punto derivado de tu ubicación. Estas consultas se usan para sugerir resultados o calcular indicaciones y, en la versión 0.5.4 y las anteriores, para mostrar el mapa.
 
 El dispositivo conserva tu tema, tus lugares guardados y hasta quince lugares recientes. Puedes quitar los lugares guardados desde la app. Para borrar todo el almacenamiento local, usa los ajustes de Android o desinstala la aplicación.
 
@@ -27,6 +27,8 @@ Usamos los reportes para corregir y corroborar información del transporte. Solo
 ## Publicidad y compras
 
 La aplicación puede mostrar un anuncio de apertura (App Open) al iniciar el proceso, no durante la guía de viaje. Los anuncios los sirve Google AdMob. AdMob puede tratar el identificador de publicidad del dispositivo, datos técnicos del aparato e interacciones con el anuncio, según las [políticas de Google](https://policies.google.com/privacy). Puedes desactivar los anuncios con una compra única in-app («Quitar anuncios») gestionada por Google Play Billing; el estado de la compra se restaura con tu cuenta de Google Play.
+
+En algunos países, por ejemplo los del Espacio Económico Europeo, el Reino Unido y Suiza, Google puede pedirte al abrir la aplicación que elijas cómo se usan tus datos para los anuncios. Usamos la plataforma de mensajes para usuarios de Google (UMP) para mostrar ese formulario y consultar el estado de tu elección. En las versiones posteriores a la 0.5.4, la aplicación solo solicita anuncios cuando ese estado lo permite y, cuando corresponda, puedes cambiar tu elección en «Acerca de Rutas de Arequipa» → «Opciones de privacidad de anuncios». El mapa, los recorridos y la guía funcionan igual, elijas lo que elijas. Si compraste «Quitar anuncios», la aplicación no solicita anuncios ni muestra ese formulario al abrirse.
 
 Cuando la compra se verifica en nuestro servidor, la app envía el token de compra de Google Play. El servidor consulta a Google el estado de ese pedido, guarda el token para reconocer la compra y los reembolsos, y devuelve un comprobante firmado que el teléfono guarda. Ese comprobante no incluye tu nombre ni tu correo.
 
